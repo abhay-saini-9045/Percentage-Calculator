@@ -67,7 +67,6 @@ class SplashScreen1 : ComponentActivity() {
                                 .size(300.dp)
 
                         )
-
                         Text(
                             modifier = Modifier.padding(bottom = 24.dp),
                             text = "Designed by Abhay Saini",
