@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+// ---- Premium Color Palette ----
+    <color name="off_white">#FFF6F7FB</color> // Background Color
+    <color name="deep_indigo">#FF4338CA</color> //Primary Color
+    <color name="darker_indigo">#FF312E81</color> //Primary Dark (title text)
+    <color name="indigo">#FF4338CA</color> // Field Border Focussed
+    <color name="soft_gray">#FFD1D5DB</color> // Field Border UnFocussed
+    <color name="near_black_slate">#FF1F2937</color> // Field Text Color
+    <color name="muted_gray">#FF6B7280</color> // Label/PlaceHolder Color
+    <color name="deep_green">#FF15803D</color> // Success Color
+    <color name="deep_red">#FFDC2626</color> // Error Color
+    <color name="a">#FFFFFFFF</color> // Button Text Color
+</resources>
